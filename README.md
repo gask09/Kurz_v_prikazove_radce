@@ -19,7 +19,7 @@
 
 Prerekvizity: 
 * bash
-* conda enviroment s GetOrganelle (viz https://github.com/Kinggerm/GetOrganelle?tab=readme-ov-file#installation--initialization) s inicializovanými referencemi, aktivovaný před spuštěním druhého skriptu 
+* conda enviroment s GetOrganelle (viz [návod](https://github.com/Kinggerm/GetOrganelle?tab=readme-ov-file#installation--initialization)) s inicializovanými referencemi, aktivovaný před spuštěním druhého skriptu 
 
 1. Stáhni si z ENA report/y skimmingových dat (např. https://www.ebi.ac.uk/ena/browser/view/PRJNA1131557) ve formátu **TSV** (report se pravděpodobně stáhne v .txt, ale to nevadí).
 
